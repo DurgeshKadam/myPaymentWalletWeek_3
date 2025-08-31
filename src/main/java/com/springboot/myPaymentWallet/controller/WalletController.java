@@ -14,6 +14,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.Map;
 
+//Controller 
 @RestController
 @RequestMapping("/v1/users/wallet")
 @Tag(name = "Wallet Operations", description = "Balance management and fund transfers between wallets")
